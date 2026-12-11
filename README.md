@@ -3,7 +3,7 @@
 
 <img src="./assets/PS1_Cyber_Guardian_Virus_Monsters.gif"
      width="100%"
-     alt="MACK0B10 Animated Terminator ASCII Scan">
+     alt="MACK0B10 Animated Cyber Guardian GIF">
 
 # MACK0B10
 
@@ -27,12 +27,12 @@
 │  [✓] USER IDENTIFIED                                 │
 │                                                      │
 │  NAME        : Jordan Mack                           │
-│  ALIAS       : MACK0B10                               │
+│  ALIAS       : MACK0B10                              │
 │  CLASS       : Computer Science Student              │
 │  UNIVERSITY  : San Francisco State University        │
-│  SPECIALTY   : Cybersecurity                          │
-│  SIDE QUEST  : PC Gaming                              │
-│  CURRENT XP  : Linux | Networking | Security+         │
+│  SPECIALTY   : Cybersecurity                         │
+│  SIDE QUEST  : PC Gaming                             │
+│  CURRENT XP  : Linux | Networking | Security+        │
 │                                                      │
 │  STATUS      : Learning. Building. Leveling Up.      │
 │                                                      │
@@ -72,6 +72,7 @@ CURRENT OBJECTIVE:
 Building a hands-on cybersecurity environment using Node.js, Express, Kali Linux, and Nmap.
 
 **Project objectives:**
+
 - Develop a functional web application with authentication.
 - Perform network reconnaissance and service enumeration.
 - Monitor login attempts and suspicious activity.
@@ -100,7 +101,9 @@ Building a hands-on cybersecurity environment using Node.js, Express, Kali Linux
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/mack0b10/mack0b10/output/github-snake-dark.svg" width="100%" alt="MACK0B10 Animated Contribution Snake">
+<img src="https://raw.githubusercontent.com/mack0b10/mack0b10/output/github-snake-dark.svg"
+     width="100%"
+     alt="MACK0B10 Animated Contribution Snake">
 
 </div>
 
