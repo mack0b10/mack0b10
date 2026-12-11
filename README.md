@@ -1,7 +1,9 @@
 
 <div align="center">
 
-<img src="./assets/terminator.gif" width="100%" alt="MACK0B10 Animated Terminator ASCII Scan">
+<img src="./assets/PS1_Cyber_Guardian_Virus_Monsters.gif"
+     width="100%"
+     alt="MACK0B10 Animated Terminator ASCII Scan">
 
 # MACK0B10
 
