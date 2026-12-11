@@ -1,11 +1,7 @@
-
 <div align="center">
-
-<img src="./assets/PS1_Cyber_Guardian_Virus_Monsters.gif"
+<img src="./PS1_Cyber_Guardian_Virus_Monsters.gif"
      width="100%"
      alt="MACK0B10 Animated Cyber Guardian GIF">
-
-# MACK0B10
 
 **JORDAN MACK**
 
@@ -120,4 +116,3 @@ LEARNING IN PROGRESS
 
 > END OF TRANSMISSION_
 ```
-
